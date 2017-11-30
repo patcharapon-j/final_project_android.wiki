@@ -991,13 +991,203 @@ AuthCredential credential = FacebookAuthProvider.getCredential(token.getToken())
 
 # APK File
 
-*Uploading*
+https://drive.google.com/open?id=1xYLud2Pyp-KdopaYTQ2A0ezQi2FOdnuq
 
 
 
 # Test Summary
 
-*Todo*
+## Unit Test
+
+### gameDetailWebsiteNullTest
+
+#### เงื่อนไข
+
+ข้อมูล Website ของ GameModel เป็น null
+
+#### ผลลัพท์ที่ต้องการ
+
+"N/A"
+
+
+
+### gameDetailWebsiteNormalTest
+
+#### เงื่อนไข
+
+ข้อมูล Website ของ GameModel เป็น "www.google.com"
+
+#### ผลลัพท์ที่ต้องการ
+
+"www.google.com"
+
+
+
+### gameDetailDeveloperNullTest
+
+#### เงื่อนไข
+
+ข้อมูล Developer ของ GameModel เป็น null
+
+#### ผลลัพท์ที่ต้องการ
+
+"N/A"
+
+
+
+### gameDetailDeveloperNormalTest
+
+#### เงื่อนไข
+
+ข้อมูล Developer ของ GameModel เป็น "Me"
+
+#### ผลลัพท์ที่ต้องการ
+
+"Me"
+
+
+
+### gameDetailPublisherNullTest
+
+#### เงื่อนไข
+
+ข้อมูล Publisher ของ GameModel เป็น "null"
+
+#### ผลลัพท์ที่ต้องการ
+
+"N/A"
+
+
+
+### gameDetailPublisherNormalTest
+
+#### เงื่อนไข
+
+ข้อมูล Publisher ของ GameModel เป็น "Valve"
+
+#### ผลลัพท์ที่ต้องการ
+
+"Valve"
+
+
+
+### gameDetailDescriptionNullTest
+
+#### เงื่อนไข
+
+ข้อมูล Description ของ GameModel เป็น null
+
+#### ผลลัพท์ที่ต้องการ
+
+"N/A"
+
+
+
+### gameDetailDescriptionNormalTest
+
+#### เงื่อนไข
+
+ข้อมูล Description ของ GameModel เป็น "Description"
+
+#### ผลลัพท์ที่ต้องการ
+
+"Description"
+
+
+
+### gameDetailPriceCoversionNormalTest
+
+#### เงื่อนไข
+
+ข้อมูล Price ของ GameModel เป็น 1299
+
+#### ผลลัพท์ที่ต้องการ
+
+"12.99$"
+
+
+
+### gameDetailPriceCoversionCentTest
+
+#### เงื่อนไข
+
+ข้อมูล Price ของ GameModel เป็น 99
+
+#### ผลลัพท์ที่ต้องการ
+
+"0.99$"
+
+
+
+### gameDetailPriceCoversionFreeTest
+
+#### เงื่อนไข
+
+ข้อมูล Price ของ GameModel เป็น 0
+
+#### ผลลัพท์ที่ต้องการ
+
+"Free"
+
+
+
+### gameDetailPriceCoversionLeadingZeroTest
+
+#### เงื่อนไข
+
+ข้อมูล Price ของ GameModel เป็น 1009
+
+#### ผลลัพท์ที่ต้องการ
+
+"10.09$"
+
+
+
+### gameDetailSupportedPlatformOneTest
+
+#### เงื่อนไข
+
+ข้อมูล GameModel รองรับแค่ Windows
+
+#### ผลลัพท์ที่ต้องการ
+
+"Windows"
+
+
+
+### gameDetailSupportedPlatformTwoTest
+
+#### เงื่อนไข
+
+ข้อมูล GameModel รองรับแค่ Windows และ Mac
+
+#### ผลลัพท์ที่ต้องการ
+
+"Windows Mac"
+
+
+
+### gameDetailSupportedPlatformAllTest
+
+#### เงื่อนไข
+
+ข้อมูล GameModel รองรับทั้ง 3 Platform
+
+#### ผลลัพท์ที่ต้องการ
+
+"Windows Linux Mac"
+
+
+
+### gameDetailDateComingSoon
+
+#### เงื่อนไข
+
+ข้อมูล Date ของ GameModel เป็น Coming Soon
+
+#### ผลลัพท์ที่ต้องการ
+
+"Coming Soon"
 
 
 
