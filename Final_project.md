@@ -20,9 +20,102 @@
 
 # Interface
 
+โดยรวมแล้วจะออกแบบตามหลัก Material Design โดยจะใช้สีหลักเป็นสีม่วงเข้ม เน้นความเรียบง่ายในการใช้งาน
+
+### Welcome
+
+หน้าแรกที่เข้ามา จะให้ Login ถ้ายังไม่ได้ Login ถ้า Login อยู่แล้วจะไปหน้า Home
+
+
+
+### Home
+
+หน้าหลักของแอพ จะประกอบไปด้วย Tab ย่อย 4 อันได้แก่
+
+#### Game
+
+เป็นหน้าที่เอาใว้ใช้ค้นหาเกมที่ต้องการ
+
+
+
+#### Hot
+
+เป็นห้าที่แสดงเกมที่เป็นที่นิยม 100 อันดับ ณ ตอนนี้
+
+
+
+#### News
+
+เป็นหน้าที่แสดงข่าวของเกมที่ติดตามอยู่
+
+
+
+#### Profile
+
+หน้าแสดงข้อมูลส่วนตัว เกมที่ติดตามอยู่ และใช้ Logout
+
+
+
+### Game Detail
+
+ถ้าคลิกที่ Card ของเกมในหน้าใดก็ตาม จะเข้าไปยังหน้ารายละอียดของเกม จะมีปุ่มเอาไว้ Share, Like, Follow  ซึ่งภายในมี 3 tab ได้แก่
+
+#### Info
+
+แสดงข้อมูลของเกมจาก Steam
+
+
+
+#### Stats
+
+แสดงของมูลทางสถิติจาก Steamspy
+
+
+
+#### News
+
+แสดงข่าวสารของเกมนั้น ๆ
+
+
+
+
+
 # APIs
 
 รายละเอียดของ API ที่ใช้
+
+## Facebook Login API
+
+ใช้ในการ Login ด้วย Facebook และดึงข้อมูลผู้ใช้
+
+**!!!ตอนนี้การ Login ด้วย Facebook มีปัญหา (การการค้นหาทราบว่า เป็นกันหลายคน น่าเป็นเป็นที่ Facebook) ทำให้ Login ด้วย Web ไม่ได้ แต่การ Login ผ่าน Facebook App ทำได้ตามปกติ**
+
+```java
+this.mCallbackManager = CallbackManager.Factory.create();
+loginButton = findViewById(R.id.login_button);
+loginButton.setReadPermissions("email", "public_profile");
+loginButton.setLoginBehavior(LoginBehavior.NATIVE_ONLY);
+loginButton.registerCallback(mCallbackManager, new FacebookCallback<LoginResult>() {
+    @Override
+    public void onSuccess(LoginResult loginResult) {
+        Log.i("Debug", loginResult.toString());
+        authenticationViewModel.authenticate(loginResult.getAccessToken());
+        showActivityIndicator();
+    }
+
+    @Override
+    public void onCancel() {
+        Log.i("Debug", "Cancel");
+    }
+
+    @Override
+    public void onError(FacebookException error) {
+        Log.d("Debug", error.toString());
+        showLoginFailToast();
+
+    }
+});
+```
 
 ## Steam Web API
 
@@ -857,8 +950,16 @@ AuthCredential credential = FacebookAuthProvider.getCredential(token.getToken())
 
 # Video Presentation
 
+*ส่งถายในวันที่ 4*
+
 # APK File
+
+*Uploading*
 
 # Test Summary
 
+*Todo*
+
 # Review
+
+*todo*
