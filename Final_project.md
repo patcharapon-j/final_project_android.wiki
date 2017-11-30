@@ -26,6 +26,8 @@
 
 หน้าแรกที่เข้ามา จะให้ Login ถ้ายังไม่ได้ Login ถ้า Login อยู่แล้วจะไปหน้า Home
 
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-52-32.jpg" width="300">
+
 
 
 ### Home
@@ -36,23 +38,29 @@
 
 เป็นหน้าที่เอาใว้ใช้ค้นหาเกมที่ต้องการ
 
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-56-11.jpg" width="300">
 
 
 #### Hot
 
 เป็นห้าที่แสดงเกมที่เป็นที่นิยม 100 อันดับ ณ ตอนนี้
 
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-53-40.jpg " width="300">
 
 
 #### News
 
 เป็นหน้าที่แสดงข่าวของเกมที่ติดตามอยู่
 
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-55-23.jpg" width="300">
+
 
 
 #### Profile
 
 หน้าแสดงข้อมูลส่วนตัว เกมที่ติดตามอยู่ และใช้ Logout
+
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-55-08.jpg" width="300">
 
 
 
@@ -64,21 +72,21 @@
 
 แสดงข้อมูลของเกมจาก Steam
 
-
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-53-59.jpg" width="300">
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-54-04.jpg" width="300">
 
 #### Stats
 
 แสดงของมูลทางสถิติจาก Steamspy
 
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-54-14.jpg" width="300">
 
 
 #### News
 
 แสดงข่าวสารของเกมนั้น ๆ
 
-
-
-
+<img src="https://github.com/patcharapon-j/final_project_android/blob/master/Screenshot/Screenshot_2017-11-30-13-54-21.jpg" width="300">
 
 # APIs
 
