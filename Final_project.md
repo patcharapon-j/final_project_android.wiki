@@ -1205,6 +1205,7 @@ https://play.google.com/store/apps/details?id=com.a58070096.patcharaponjoksamut.
 
 
 ## UI Test
+### !การทดสอบ UI นั้นให้ทำการ login เอาไว้ก่อนแล้วคอยทำการ test
 
 ### homeActivityTestSelectNewsTabIsDisplayed
 
@@ -1267,3 +1268,4 @@ https://play.google.com/store/apps/details?id=com.a58070096.patcharaponjoksamut.
 #### ผลลัพท์ที่ต้องการ
 
 แสดง Logout Dialog ที่มี String ว่า "Are you sure you want to Logout?"
+
